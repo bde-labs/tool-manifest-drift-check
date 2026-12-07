@@ -31,3 +31,8 @@ def main(argv: List[str], stdout: TextIO, stderr: TextIO) -> int:
     except InputError as error:
         stderr.write('error: ' + str(error) + '\n')
         return 2
+
+
+def main_cli() -> int:
+    """Console-script entry point."""
+    return main(sys.argv[1:], sys.stdout, sys.stderr)
